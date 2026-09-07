@@ -1,0 +1,28 @@
+p {
+    text-align: justify;
+    font-size: 18px;
+    line-height: 1.6;
+    background-color: red;
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.bio {
+    color: black;
+    line-height: 1.6;
+    background-color: aquamarine;
+}
+
+#nama {
+    text-align: center;
+    color: white;
+}
+
+body {
+    background-color: peru;
+    font-family: 'Segoe UI', sans-serif;
+}
