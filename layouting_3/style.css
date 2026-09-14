@@ -1,0 +1,13 @@
+.galeri {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+    border: 5px solid red;
+    padding: 16px;
+    background-color: aqua;
+}
+
+.galeri div {
+    border: 5px solid darkblue;
+    background-color: aquamarine;
+}
