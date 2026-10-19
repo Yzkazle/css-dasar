@@ -128,3 +128,65 @@ body {
   border-radius: 4px;
   text-align: center;
 }
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #FAFAFA;
+  padding: 15px 30px;
+  border-radius: 25px;
+}
+
+.social {
+  gap: 20px;
+  display: flex;
+}
+
+.social a {
+  color: black;
+}
+
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+  }
+
+  .menu {
+    margin-right: 35px;
+  }
+
+  .hero {
+    
+  }
+
+  .footer {
+    flex-wrap: wrap;
+  }
+
+  .galeri {
+    flex-direction: column 2;
+  }
+
+  .kartu {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .img-placeholder {
+    max-width: 100%;
+    height: auto;
+    box-sizing: border-box;
+  }
+
+  .galeri-produk {
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 480px) {
+  .galeri {
+    flex-direction: column 1;
+  }
+}
